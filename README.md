@@ -18,8 +18,19 @@ Do It! is a Flutter task-management app for organizing everyday tasks. It includ
 
 The app includes a splash screen and welcome screen, Login, Register, Home (empty and populated task list), Add Task, Edit Task, Profile, Update Profile, Change Password, and Settings screens.
 
-> Cart and Checkout screens are not part of this task-management project.
+| Welcome | Login | Register |
+| --- | --- | --- |
+| <img src="screenshots/welcome.png" alt="Welcome screen" width="180"> | <img src="screenshots/login.png" alt="Login screen" width="180"> | <img src="screenshots/register.png" alt="Register screen" width="180"> |
 
+| Home (empty) | Home (with tasks) | Add Task |
+| --- | --- | --- |
+| <img src="screenshots/home-empty.png" alt="Home screen with no tasks" width="180"> | <img src="screenshots/home-tasks.png" alt="Home screen with tasks" width="180"> | <img src="screenshots/add-task.png" alt="Add Task screen" width="180"> |
+
+| Edit Task |
+| --- |
+| <img src="screenshots/edit-task.png" alt="Edit Task screen" width="180"> |
+
+> Cart and Checkout screens are not part of this task-management project.
 ## Technology
 
 - **Flutter** and **Dart** (the package requires Dart `^3.11.5`)
@@ -84,19 +95,3 @@ assets/
   images/         Raster and SVG interface assets
 screenshots/      Project screenshots
 ```
-
-## Screenshots
-
-| Welcome | Login | Register |
-| --- | --- | --- |
-| <img src="screenshots/welcome.png" alt="Welcome screen" width="180"> | <img src="screenshots/login.png" alt="Login screen" width="180"> | <img src="screenshots/register.png" alt="Register screen" width="180"> |
-
-| Home (empty) | Home (with tasks) | Add Task |
-| --- | --- | --- |
-| <img src="screenshots/home-empty.png" alt="Home screen with no tasks" width="180"> | <img src="screenshots/home-tasks.png" alt="Home screen with tasks" width="180"> | <img src="screenshots/add-task.png" alt="Add Task screen" width="180"> |
-
-| Edit Task |
-| --- |
-| <img src="screenshots/edit-task.png" alt="Edit Task screen" width="180"> |
-
-Cart and Checkout screens are not part of this task-management project.
