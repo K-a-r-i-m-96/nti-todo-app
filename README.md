@@ -87,4 +87,16 @@ screenshots/      Project screenshots
 
 ## Screenshots
 
-The `screenshots/` directory is reserved for app captures. The screenshots supplied with the request were displayed inline in chat and were not available as image files in the repository workspace, so no screenshot binaries could be added or linked here. The screens currently implemented are listed above; there are no Cart or Checkout screens in this project.
+| Welcome | Login | Register |
+| --- | --- | --- |
+| <img src="screenshots/welcome.png" alt="Welcome screen" width="180"> | <img src="screenshots/login.png" alt="Login screen" width="180"> | <img src="screenshots/register.png" alt="Register screen" width="180"> |
+
+| Home (empty) | Home (with tasks) | Add Task |
+| --- | --- | --- |
+| <img src="screenshots/home-empty.png" alt="Home screen with no tasks" width="180"> | <img src="screenshots/home-tasks.png" alt="Home screen with tasks" width="180"> | <img src="screenshots/add-task.png" alt="Add Task screen" width="180"> |
+
+| Edit Task |
+| --- |
+| <img src="screenshots/edit-task.png" alt="Edit Task screen" width="180"> |
+
+Cart and Checkout screens are not part of this task-management project.
