@@ -1,17 +1,90 @@
-# untitled
+# Do It! - Task Manager
 
-A new Flutter project.
+Do It! is a Flutter task-management app for organizing everyday tasks. It includes account registration and login, task creation and editing, due dates, task groups, and English/Arabic localization.
+
+[View the GitHub repository](https://github.com/K-a-r-i-m-96/nti-todo-app)
+
+## Features
+
+- Register and log in through the app's REST API, with email and password validation.
+- View tasks loaded from the API, with loading and empty states.
+- Create, edit, and delete tasks; assign each task to Home, Personal, or Work.
+- Set a task's due date and time, and mark tasks as done.
+- Pick a profile image during registration.
+- Update the display name and choose English or Arabic; the language selection is saved between launches.
+- Responsive layouts, SVG and raster assets, and generated English and Arabic localizations.
+
+## Screens
+
+The app includes a splash screen and welcome screen, Login, Register, Home (empty and populated task list), Add Task, Edit Task, Profile, Update Profile, Change Password, and Settings screens.
+
+> Cart and Checkout screens are not part of this task-management project.
+
+## Technology
+
+- **Flutter** and **Dart** (the package requires Dart `^3.11.5`)
+- **flutter_bloc** for feature state management
+- **Dio** and **dartz** for REST requests and result handling
+- **shared_preferences** for local preferences and cached values
+- **image_picker** for selecting profile images
+- **flutter_svg**, **google_fonts**, and **flutter_screenutil** for the interface
+- **flutter_localizations** and **intl**, with English and Arabic ARB translation files
+- **cupertino_icons** for icon assets and **flutter_launcher_icons** for launcher icon configuration
+
+Development dependencies include **flutter_test**, **bloc_test**, and **flutter_lints**.
+
+Runtime dependencies are declared in [`pubspec.yaml`](pubspec.yaml). The app's REST API base URL is configured in [`lib/core/network/end_points.dart`](lib/core/network/end_points.dart).
+
+## Installation
+
+1. Install the [Flutter SDK](https://docs.flutter.dev/get-started/install) with a Dart SDK that satisfies the constraint in `pubspec.yaml`.
+2. Clone the repository and enter the project directory:
+
+   ```bash
+   git clone https://github.com/K-a-r-i-m-96/nti-todo-app.git
+   cd nti-todo-app
+   ```
+
+3. Fetch the project dependencies:
+
+   ```bash
+   flutter pub get
+   ```
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Start an emulator or connect a device, then run:
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+flutter run
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+The app communicates with the REST API configured in `lib/core/network/end_points.dart`, so API-dependent features require network access and an available backend. From the welcome screen, tap **Let's Start** to register; existing users can open Login from the registration screen. After signing in, use the Home screen to add tasks and manage existing ones.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+To run the project's checks:
+
+```bash
+flutter analyze
+flutter test
+```
+
+## Project Structure
+
+```text
+lib/
+  core/           Shared components, cache, networking, and translation
+  features/
+    auth/         Welcome, registration, login, and password screens
+    home/         Task list, task forms, models, repositories, and cubits
+    onboarding/   Splash screen
+    settings/     Profile and language settings
+  l10n/           English and Arabic localization resources
+assets/
+  icon/           App icon source
+  images/         Raster and SVG interface assets
+screenshots/      Project screenshots
+```
+
+## Screenshots
+
+The `screenshots/` directory is reserved for app captures. The screenshots supplied with the request were displayed inline in chat and were not available as image files in the repository workspace, so no screenshot binaries could be added or linked here. The screens currently implemented are listed above; there are no Cart or Checkout screens in this project.
